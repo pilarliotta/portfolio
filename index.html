@@ -899,9 +899,21 @@ footer {
 <section class="section" id="work">
   <div class="section-header">
     <h2 class="section-title">Featured<br><em>Work</em></h2>
-    <span class="section-count">06 projects</span>
+    <span class="section-count">07 projects</span>
   </div>
   <div class="featured-grid">
+
+    <!-- Beyond Words — newest, full width video card -->
+    <div class="featured-item feat-beyondwords" style="grid-column:1/-1; height:480px;" onclick="openOverlay('beyondwords')">
+      <video preload="none" autoplay muted loop playsinline poster="projects/beyondwords/visitors-poster.jpg" src="projects/beyondwords/visitors.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;"></video>
+      <div class="featured-overlay" style="z-index:1;"></div>
+      <div class="featured-info" style="z-index:2;">
+        <span class="featured-tag">Exhibit Design · Interaction · 2026 · Heureka</span>
+        <div class="featured-name">Beyond Words</div>
+        <div class="featured-desc">Interactive exhibit prototype developed with Heureka, the Finnish Science Centre. Two visitors, two soft motion sensors, two glowing forms that meet when they move in sync.</div>
+      </div>
+      <div class="featured-arrow" style="z-index:2;">→</div>
+    </div>
 
     <!-- Chastain — hero full width -->
     <div class="featured-item feat-chastain" style="grid-column:1/-1; height:480px;" onclick="openOverlay('chastain')">
@@ -1494,8 +1506,109 @@ footer {
       <p class="overlay-reflection-body">The project explores surveillance, attention as data, and material traces of viewing. Looking is never neutral — this piece makes that legible by printing a receipt of your gaze, complete with fixation points and time-on-object data.</p>
     </div>
   </div>
-  <div class="overlay-next" onclick="closeOverlay('perception'); openOverlay('chastain')">
-    <div><div class="overlay-next-label">Back to start</div><div class="overlay-next-name">Chastain Horse Park</div></div>
+  <div class="overlay-next" onclick="closeOverlay('perception'); openOverlay('beyondwords')">
+    <div><div class="overlay-next-label">Back to start</div><div class="overlay-next-name">Beyond Words</div></div>
+    <div class="overlay-next-arrow">→</div>
+  </div>
+</div>
+
+<!-- BEYOND WORDS -->
+<div class="project-overlay" id="overlay-beyondwords" role="dialog" aria-modal="true">
+  <div class="overlay-nav">
+    <button class="overlay-back" onclick="closeOverlay('beyondwords')">Back to work</button>
+    <span class="overlay-title-small">Beyond Words</span>
+  </div>
+  <div class="overlay-hero">
+    <div class="overlay-hero-img">
+      <div class="overlay-hero-img-inner">
+        <img loading="lazy" decoding="async" src="projects/beyondwords/installation.webp" alt="Beyond Words installed at Heureka: exhibit posters, a screen with two glowing forms, and two fabric controllers on a spotlit table">
+      </div>
+      <div class="accent-bar"></div>
+    </div>
+    <div class="overlay-hero-content">
+      <div>
+        <div class="overlay-eyebrow">Exhibit Design · Interaction · 2026 · Heureka</div>
+        <h2 class="overlay-project-title">Beyond<br><em>Words</em></h2>
+        <p class="overlay-desc">This exhibit explores connection through the senses, proving that touch, sound, and light can make an invisible bond of human connection visible. Here, visitors will feel the exact moment their actions fall into perfect sync.</p>
+        <p class="overlay-desc">Our team is working with Heureka, the Finnish Science Centre, on an exhibit concept about connection through the senses. Minjung (Katelyn) Cho, Chelsea Han, and I traveled to Vantaa, Finland to present the prototype in person on the museum floor. Developed in MFA Design &amp; Technology at Parsons School of Design, The New School, with guidance from Brad MacDonald.</p>
+      </div>
+      <div class="overlay-meta-grid">
+        <div><div class="overlay-meta-label">Role</div><div class="overlay-meta-val">Visual Design, TouchDesigner Visuals, Exhibit Graphics</div></div>
+        <div><div class="overlay-meta-label">Year</div><div class="overlay-meta-val">2026</div></div>
+        <div><div class="overlay-meta-label">Category</div><div class="overlay-meta-val">Exhibit Design, Interaction</div></div>
+        <div><div class="overlay-meta-label">Context</div><div class="overlay-meta-val">Parsons MFA DT × Heureka</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="overlay-gallery">
+    <div class="overlay-gallery-title">On site at Heureka · Vantaa, Finland</div>
+    <div style="display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:2px; margin-bottom:64px;">
+      <div class="overlay-grid-item" style="aspect-ratio:16/9;">
+        <video preload="none" poster="projects/beyondwords/visitors-poster.jpg" src="projects/beyondwords/visitors.mp4" autoplay muted loop playsinline></video>
+        <span>Two visitors, one controller each</span>
+      </div>
+      <div class="overlay-grid-item" style="aspect-ratio:auto; background:#000;">
+        <video preload="none" poster="projects/beyondwords/screen-forms-poster.jpg" src="projects/beyondwords/screen-forms.mp4" autoplay muted loop playsinline style="object-position:50% 25%;"></video>
+        <span>Forms responding live</span>
+      </div>
+    </div>
+
+    <div class="overlay-gallery-title">The idea · Interpersonal synchrony</div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:32px; margin-bottom:64px;">
+      <p class="overlay-desc" style="margin:0;">Interpersonal synchrony is the coordination of movements, rhythms, or behaviors between people during social interaction. As people interact, their actions naturally begin to align, creating shared rhythms that build connection and cooperation.</p>
+      <p class="overlay-desc" style="margin:0;">Two strangers each hold a soft controller. They can't talk through it, only move. The visit follows five stages: Orient, Crisis, Escalation, Discovery, and Discuss. As their gestures fall into the same rhythm, the two glowing forms on screen drift together and merge.</p>
+    </div>
+
+    <div class="overlay-gallery-title">How it works · Touch → sensor → TouchDesigner → light</div>
+    <div class="overlay-grid" style="margin-bottom:24px;">
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/beyondwords/controllers.webp" alt="Purple and yellow fabric pillow controllers">
+        <span>Hand-sewn controllers</span>
+      </div>
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/beyondwords/controller-inside.webp" alt="Arduino Nano 33 IoT next to an opened fabric controller">
+        <span>Arduino Nano 33 IoT inside</span>
+      </div>
+      <div class="overlay-grid-item" style="background:#000;">
+        <video preload="none" poster="projects/beyondwords/touchdesigner-network-poster.jpg" src="projects/beyondwords/touchdesigner-network.mp4" autoplay muted loop playsinline></video>
+        <span>TouchDesigner network</span>
+      </div>
+    </div>
+    <p class="overlay-desc" style="margin-bottom:64px;">Each pillow holds an Arduino Nano 33 IoT. Its built-in 6-axis motion sensor (accelerometer and gyroscope) reads side to side, up and down, and how fast you move. Both streams go into TouchDesigner, where filters smooth the signal and math operators remap it into the position, scale, and glow of each visitor's form.</p>
+
+    <div class="overlay-gallery-title">Exhibit graphics · 5400 × 7200 px</div>
+    <div class="overlay-grid" style="margin-bottom:24px;">
+      <div class="overlay-grid-item" style="aspect-ratio:3/4; background:#000;">
+        <img loading="lazy" decoding="async" src="projects/beyondwords/poster-invitation.webp" alt="Beyond Words poster: Can you feel when you're in sync?">
+        <span>Invitation</span>
+      </div>
+      <div class="overlay-grid-item" style="aspect-ratio:3/4; background:#000;">
+        <img loading="lazy" decoding="async" src="projects/beyondwords/poster-it-takes-two.webp" alt="It Takes Two poster explaining interpersonal synchrony and the five stages">
+        <span>It Takes Two · Five stages</span>
+      </div>
+      <div class="overlay-grid-item" style="aspect-ratio:3/4; background:#000;">
+        <img loading="lazy" decoding="async" src="projects/beyondwords/poster-feedback.webp" alt="Feedback poster: Can you feel the connection? Tell us what you felt, with a QR code">
+        <span>Reflection · Feedback QR</span>
+      </div>
+    </div>
+    <p class="overlay-desc" style="margin-bottom:64px;">I designed the identity around the two visitors: cyan for one, yellow for the other, glowing on black so print matches screen. The three posters carry a visitor from invitation, to the science, to reflection.</p>
+
+    <div class="overlay-gallery-title">Team</div>
+    <div class="overlay-meta-grid" style="margin-bottom:64px;">
+      <div><div class="overlay-meta-label">Pilar Liotta</div><div class="overlay-meta-val">All visuals: TouchDesigner visuals, exhibit identity, posters</div></div>
+      <div><div class="overlay-meta-label">Minjung (Katelyn) Cho</div><div class="overlay-meta-val">TouchDesigner visuals, engineering, sensors</div></div>
+      <div><div class="overlay-meta-label">Zohar Bernoviz</div><div class="overlay-meta-val">Sensors</div></div>
+      <div><div class="overlay-meta-label">Chelsea Han</div><div class="overlay-meta-val">Writing, project overview</div></div>
+    </div>
+  </div>
+  <div class="overlay-reflection">
+    <div><h3 class="overlay-reflection-title">Can you feel<br>when you're <em>in sync?</em></h3></div>
+    <div>
+      <p class="overlay-reflection-body">Connection usually happens below the level of language. This project gave that moment a shape and a light, so two strangers could see themselves falling into rhythm. Designing it meant making print, screen, and object read as one system, and making the visuals respond to people in real time.</p>
+    </div>
+  </div>
+  <div class="overlay-next" onclick="closeOverlay('beyondwords'); openOverlay('chastain')">
+    <div><div class="overlay-next-label">Next project</div><div class="overlay-next-name">Chastain Horse Park</div></div>
     <div class="overlay-next-arrow">→</div>
   </div>
 </div>
