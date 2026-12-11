@@ -899,7 +899,7 @@ footer {
 <section class="section" id="work">
   <div class="section-header">
     <h2 class="section-title">Featured<br><em>Work</em></h2>
-    <span class="section-count">07 projects</span>
+    <span class="section-count">08 projects</span>
   </div>
   <div class="featured-grid">
 
@@ -911,6 +911,18 @@ footer {
         <span class="featured-tag">Prototype · Exhibit Design · Interaction · 2026 · Heureka</span>
         <div class="featured-name">Beyond Words</div>
         <div class="featured-desc">Interactive exhibit prototype developed with Heureka, the Finnish Science Centre. Two visitors, two soft motion sensors, two glowing forms that meet when they move in sync.</div>
+      </div>
+      <div class="featured-arrow" style="z-index:2;">→</div>
+    </div>
+
+    <!-- Honey Locust Park — Urban Futures, full width video card -->
+    <div class="featured-item feat-honeylocust" style="grid-column:1/-1; height:480px;" onclick="openOverlay('honeylocust')">
+      <video preload="none" autoplay muted loop playsinline poster="projects/honeylocust/card-loop-poster.jpg" src="projects/honeylocust/card-loop.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;"></video>
+      <div class="featured-overlay" style="z-index:1;"></div>
+      <div class="featured-info" style="z-index:2;">
+        <span class="featured-tag">Urban Design · Unity · Environmental Graphics · 2026 · Parsons</span>
+        <div class="featured-name">The Reimagined Honey Locust Park</div>
+        <div class="featured-desc">A speculative redesign of Honey Locust Park on East 59th Street, built and walked through in Unity: a free outdoor gym, a "Keep Moving, NYC!" mural, a bike loop, and new places to sit.</div>
       </div>
       <div class="featured-arrow" style="z-index:2;">→</div>
     </div>
@@ -1618,7 +1630,142 @@ footer {
       <p class="overlay-reflection-body">Connection usually happens below the level of language. This project gave that moment a shape and a light, so two strangers could see themselves falling into rhythm. Designing it meant making print, screen, and object read as one system, and making the visuals respond to people in real time.</p>
     </div>
   </div>
-  <div class="overlay-next" onclick="closeOverlay('beyondwords'); openOverlay('chastain')">
+  <div class="overlay-next" onclick="closeOverlay('beyondwords'); openOverlay('honeylocust')">
+    <div><div class="overlay-next-label">Next project</div><div class="overlay-next-name">The Reimagined Honey Locust Park</div></div>
+    <div class="overlay-next-arrow">→</div>
+  </div>
+</div>
+
+<!-- HONEY LOCUST PARK -->
+<div class="project-overlay" id="overlay-honeylocust" role="dialog" aria-modal="true">
+  <div class="overlay-nav">
+    <button class="overlay-back" onclick="closeOverlay('honeylocust')">Back to work</button>
+    <span class="overlay-title-small">The Reimagined Honey Locust Park · Urban Futures</span>
+  </div>
+  <div class="overlay-hero">
+    <div class="overlay-hero-img">
+      <div class="overlay-hero-img-inner">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/hero-gym-mural.webp" alt="Unity render of the outdoor gym: balance logs, parallel bars and pull-up frames on green turf in front of the Keep Moving, NYC! mural">
+      </div>
+      <div class="accent-bar"></div>
+    </div>
+    <div class="overlay-hero-content">
+      <div>
+        <div class="overlay-eyebrow">Urban Design · Unity · Environmental Graphics · 2026 · Parsons</div>
+        <h2 class="overlay-project-title">The Reimagined<br><em>Honey Locust Park</em></h2>
+        <p class="overlay-desc">Honey Locust Park is a small garden on East 59th Street, tucked against the stone wall of the Queensboro Bridge approach. Our team imagined how it could serve more of the neighborhood: hospital workers on break, runners, dog walkers, cyclists, and older neighbors looking for a quiet bench.</p>
+        <p class="overlay-desc">We kept the existing garden and its honey locust trees, and redesigned the service court beside it into a free outdoor gym, added a bike loop, and gave the promenade new seating. The whole park was built in Unity so it can be walked through at eye level.</p>
+        <p class="overlay-desc">Made in Urban Futures, MFA Design &amp; Technology at Parsons School of Design, The New School, taught by Professor Anthony Deen, with my teammates Fan, Ada, and Lu.</p>
+        <p class="overlay-desc"><strong>Status: in progress.</strong> The class presentation is still being finalized, and the model will keep changing.</p>
+        <a href="https://www.figma.com/deck/zWDhf2UCKDWl360QWiGvyN/Urban-Futures-%E2%80%93-Orange-Group-%C2%B7-Strategies?node-id=2-2" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;margin-top:8px;font-family:var(--mono);font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text);text-decoration:none;padding:14px 20px;border:1px solid var(--border);transition:background 0.2s,border-color 0.2s;">View presentation · in progress <span style="color:var(--accent);transition:color 0.3s;">→</span></a>
+      </div>
+      <div class="overlay-meta-grid">
+        <div><div class="overlay-meta-label">Role</div><div class="overlay-meta-val">Mural and gym sign design, fitness court, site furniture, Unity scene and walkthrough</div></div>
+        <div><div class="overlay-meta-label">Year</div><div class="overlay-meta-val">2026 · In progress</div></div>
+        <div><div class="overlay-meta-label">Category</div><div class="overlay-meta-val">Urban Design, Environmental Graphics, 3D</div></div>
+        <div><div class="overlay-meta-label">Context</div><div class="overlay-meta-val">Urban Futures · Parsons MFA DT</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="overlay-gallery">
+    <div class="overlay-gallery-title">Walkthrough · Unity, 64-inch eye height</div>
+    <div class="overlay-grid-item" style="aspect-ratio:16/9; margin-bottom:24px; background:#000;">
+      <video preload="none" poster="projects/honeylocust/walkthrough-poster.jpg" src="projects/honeylocust/walkthrough.mp4" controls playsinline style="object-fit:contain;"></video>
+    </div>
+    <p class="overlay-desc" style="margin-bottom:64px;">A three-minute walk at standing eye height: through the garden, along the promenade seating, up the ramp past the bike loop, down 59th Street, and into the gym to read the sign and end at the mural.</p>
+
+    <div class="overlay-gallery-title">The garden</div>
+    <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px; margin-bottom:64px;">
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/garden-path.webp" alt="Garden path between grasses and flowering plantings, with the bridge arches behind">
+        <span>Garden path</span>
+      </div>
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/garden-aisle.webp" alt="A parent carrying a child down the central garden aisle">
+        <span>Centre aisle</span>
+      </div>
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/garden-arches.webp" alt="View across the garden toward the arches, tables and a man on a bench">
+        <span>Toward the arches</span>
+      </div>
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/garden-from-59th.webp" alt="The garden seen from 59th Street, with a bench and the stone arches">
+        <span>From 59th Street</span>
+      </div>
+    </div>
+
+    <div class="overlay-gallery-title">Places to sit</div>
+    <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px; margin-bottom:64px;">
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/promenade-seating.webp" alt="A man in a green sweater at a green bistro table on the promenade">
+        <span>Promenade tables</span>
+      </div>
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/west-arch-bench.webp" alt="An older man resting on a bench under the west arch, beside the drinking fountain">
+        <span>West arch bench and fountain</span>
+      </div>
+    </div>
+
+    <div class="overlay-gallery-title">The gym · Mural and sign designed by me</div>
+    <div style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px; margin-bottom:64px;">
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/gym-entrance.webp" alt="Looking into the fenced outdoor gym from the entrance, with the mural on the bridge wall">
+        <span>Gym entrance</span>
+      </div>
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/gym-and-mural.webp" alt="Pull-up frames and parallel bars on turf in front of the mural">
+        <span>Stations and mural</span>
+      </div>
+    </div>
+    <div style="display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:2px; margin-bottom:24px;">
+      <div class="overlay-grid-item" style="aspect-ratio:2821/1128; background:#000;">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/mural-design.webp" alt="Keep Moving, NYC! mural: green figures stretching, doing push-ups and step-ups on a dark green wave">
+        <span>Keep Moving, NYC! · mural design</span>
+      </div>
+      <div class="overlay-grid-item" style="aspect-ratio:1086/1448; background:#000;">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/sign-design.webp" alt="Honey Locust Gym sign with four station instructions and park rules">
+        <span>Honey Locust Gym · sign design</span>
+      </div>
+    </div>
+    <p class="overlay-desc" style="margin-bottom:64px;">I designed the mural and the gym sign. The mural runs the length of the bridge wall behind the court, so the gym reads from the street. The sign explains each station (pull-up stations, parallel bars, balance beams, gymnastic bars) and the shared rules in simple icons. Some of the gym equipment models are free, public-domain 3D assets.</p>
+
+    <div class="overlay-gallery-title">Bike loop and street life</div>
+    <div class="overlay-grid" style="margin-bottom:64px;">
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/bike-loop.webp" alt="Green bike loop curving along the fence beside the garden">
+        <span>The bike loop</span>
+      </div>
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/bike-loop-parking.webp" alt="Sheltered bike parking beside the bike loop">
+        <span>Sheltered bike parking</span>
+      </div>
+      <div class="overlay-grid-item">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/bike-rings.webp" alt="Bike rings at the gym entrance with a commuter and the mural behind">
+        <span>Bike rings at the gym</span>
+      </div>
+    </div>
+    <div style="display:grid; grid-template-columns:minmax(0,1fr); gap:2px; margin-bottom:64px;">
+      <div class="overlay-grid-item" style="aspect-ratio:16/9;">
+        <img loading="lazy" decoding="async" src="projects/honeylocust/street-dog-walker.webp" alt="A hospital worker walking her dog along 59th Street, with the mural in the distance">
+        <span>59th Street · a dog walker on her way to work</span>
+      </div>
+    </div>
+
+    <div class="overlay-gallery-title">Team</div>
+    <div class="overlay-meta-grid" style="margin-bottom:64px;">
+      <div><div class="overlay-meta-label">Pilar Liotta</div><div class="overlay-meta-val">Mural, gym sign, fitness court, site furniture, Unity walkthrough</div></div>
+      <div><div class="overlay-meta-label">Team</div><div class="overlay-meta-val">Pilar · Fan · Ada · Lu</div></div>
+      <div><div class="overlay-meta-label">Professor</div><div class="overlay-meta-val">Anthony Deen</div></div>
+      <div><div class="overlay-meta-label">Course</div><div class="overlay-meta-val">Urban Futures · Parsons MFA DT</div></div>
+    </div>
+  </div>
+  <div class="overlay-reflection">
+    <div><h3 class="overlay-reflection-title">Keep moving,<br><em>NYC.</em></h3></div>
+    <div>
+      <p class="overlay-reflection-body">A park this small has to work hard. Walking through it in Unity, at eye level, showed us what a plan drawing can't: whether a bench feels exposed, whether the sign can be read from the gate, whether the mural pulls you in from the street.</p>
+    </div>
+  </div>
+  <div class="overlay-next" onclick="closeOverlay('honeylocust'); openOverlay('chastain')">
     <div><div class="overlay-next-label">Next project</div><div class="overlay-next-name">Chastain Horse Park</div></div>
     <div class="overlay-next-arrow">→</div>
   </div>
